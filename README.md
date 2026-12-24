@@ -6,7 +6,9 @@ Export customer reviews from **Amazon, Target, and Walmart** to a clean, analysi
 **Website:** https://scrapeforge-tools.store/  
 **Privacy policy:** https://scrapeforge-tools.store/privacy.html
 
-[Watch the demo video](demo-preview.mp4)
+## Product Demo
+
+[![Watch the demo video](https://img.youtube.com/vi/zRYF9g_Byu0/hqdefault.jpg)](https://www.youtube.com/watch?v=zRYF9g_Byu0)
 
 The demo shows a CSV containing Amazon, Target, and Walmart product links being imported, scanned, and exported.
 
